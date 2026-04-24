@@ -12,7 +12,7 @@ setup(
         install_requires = [
             "py == 1.4.31",
             "six == 1.9.0",
-            "SQLAlchemy == 1.0.13",
+            "SQLAlchemy == 1.3.0b3",
             "sqlalchemy-migrate == 0.9.7",
             "SQLAlchemy-Utils == 0.30.9"
         ],
